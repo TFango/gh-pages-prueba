@@ -3,6 +3,7 @@
   "version": "0.0.1",
   "description": "",
   "main": "dist/index.js",
+  "homepage": "https:TFango//.github.io/ts-es-modules-web",
   "scripts": {
     "build": "tsc",
     "dev": "http-server & tsc -w",
@@ -12,6 +13,7 @@
   "author": "Marce Zapaia <marce@apx.school> (https://apx.school)",
   "license": "ISC",
   "devDependencies": {
+    "gh-pages": "^6.3.0",
     "http-server": "^14.1.1",
     "typescript": "^5.3.3"
   }
